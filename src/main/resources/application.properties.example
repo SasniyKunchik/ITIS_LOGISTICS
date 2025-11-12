@@ -1,0 +1,3 @@
+db.url=YOUR_URL_DATABASE
+db.user=YOUR_USER
+db.password=YOUR_DATABASE_PASSWORD_HERE
